@@ -1,0 +1,721 @@
+[
+  {
+    "description": "  As a booking system administrator\n  I want to authenticate with the API\n  So that I can perform authorized operations",
+    "elements": [
+      {
+        "description": "",
+        "id": "authentication;successful-authentication-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Successful authentication with valid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 22804699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I have valid authentication credentials",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3562399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I authenticate with the API",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1670858199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I should receive an authentication token",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 743600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the response should be successful",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 365699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2099599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@auth",
+            "line": 6
+          },
+          {
+            "name": "@smoke",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "authentication",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Authentication",
+    "tags": [],
+    "uri": "src\\features\\authentication.feature"
+  },
+  {
+    "description": "  As a hotel booking system user\n  I want to manage bookings through the API\n  So that I can create, read, update, and delete booking records",
+    "elements": [
+      {
+        "description": "",
+        "id": "booking-management---crud-operations;create-a-new-booking-successfully",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Create a new booking successfully",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1287900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the booking API is available",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 349029100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I have valid authentication credentials",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 992799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "I have valid booking details",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 250099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "I create a new booking",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 346224999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "the booking should be created successfully",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:32"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 949000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "the response should contain the booking details",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1361399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "the booking ID should be returned",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 590799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3039700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@create",
+            "line": 10
+          },
+          {
+            "name": "@smoke",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "booking-management---crud-operations;retrieve-a-specific-booking-by-id",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Retrieve a specific booking by ID",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2668300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the booking API is available",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 351003800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I have valid authentication credentials",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 896699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 21,
+            "name": "a booking exists in the system",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 346317600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 22,
+            "name": "I request the booking by ID",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 344958400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "I should receive the booking details",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:67"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 979900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "the response should be successful",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 304699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1203200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@read",
+            "line": 19
+          },
+          {
+            "name": "@smoke",
+            "line": 19
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "booking-management---crud-operations;update-an-existing-booking-completely",
+        "keyword": "Scenario",
+        "line": 29,
+        "name": "Update an existing booking completely",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1225700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the booking API is available",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 343809399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I have valid authentication credentials",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 925399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 30,
+            "name": "I am authenticated",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 343320099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "a booking exists in the system",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 344986100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 32,
+            "name": "I update the booking with new details",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:81"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 349190800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 33,
+            "name": "the booking should be updated successfully",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:94"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 545900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "the response should contain the updated booking details",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:98"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 811800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 343675700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@update",
+            "line": 28
+          },
+          {
+            "name": "@smoke",
+            "line": 28
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "booking-management---crud-operations;partially-update-an-existing-booking",
+        "keyword": "Scenario",
+        "line": 37,
+        "name": "Partially update an existing booking",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1747199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the booking API is available",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 342608599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I have valid authentication credentials",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 841500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 38,
+            "name": "I am authenticated",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 353487599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "a booking exists in the system",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 346592999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 40,
+            "name": "I partially update the booking",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:87"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 346320300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 41,
+            "name": "the booking should be updated successfully",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:94"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 644699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "only the specified fields should be changed",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:104"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 719899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 343632200
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@update",
+            "line": 36
+          },
+          {
+            "name": "@smoke",
+            "line": 36
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "booking-management---crud-operations;delete-an-existing-booking",
+        "keyword": "Scenario",
+        "line": 46,
+        "name": "Delete an existing booking",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1496699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "the booking API is available",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 340827999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I have valid authentication credentials",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 721699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 47,
+            "name": "I am authenticated",
+            "match": {
+              "location": "src\\steps\\authentication-steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 342841000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 48,
+            "name": "a booking exists in the system",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:52"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 342854499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 49,
+            "name": "I delete the booking",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:115"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 340248899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 50,
+            "name": "the booking should be deleted successfully",
+            "match": {
+              "location": "src\\steps\\booking-steps.ts:128"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 631699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 353238800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@delete",
+            "line": 45
+          },
+          {
+            "name": "@smoke",
+            "line": 45
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "booking-management---crud-operations",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Booking Management - CRUD Operations",
+    "tags": [],
+    "uri": "src\\features\\booking-crud.feature"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "restful-playwright-bdd",
+  "version": "1.0.0",
+  "description": "Playwright BDD tests for Restful Booker API",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js",
+    "report": "npx ts-node reporter.ts",
+    "test:bdd:html": "npx cucumber-js --format html:reports/cucumber-report.html",
+    "test:bdd:json": "npx cucumber-js --format json:reports/cucumber-report.json",
+    "test:bdd:tags": "npx cucumber-js --tags @TC_2 --format html:reports/cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@cucumber/gherkin": "^27.0.0",
+    "@cucumber/pretty-formatter": "^1.0.0",
+    "dotenv": "^17.2.2",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "playwright-bdd": "^8.4.1"
+  }
+}
